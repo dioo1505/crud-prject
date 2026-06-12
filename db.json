@@ -1,0 +1,37 @@
+{
+  "students": [
+    {
+      "name": "diyora",
+      "course": "IELTS",
+      "score": 0,
+      "active": true,
+      "createdAt": "2026-06-12T09:49:00.308Z",
+      "id": "6I0aBx_YO7E"
+    },
+    {
+      "name": "hayotbek",
+      "course": "General English",
+      "score": 0,
+      "active": true,
+      "createdAt": "2026-06-12T09:49:05.524Z",
+      "id": "7fIc4CEOseU"
+    },
+    {
+      "name": "otabek",
+      "course": "CEFR B2",
+      "score": 0,
+      "active": false,
+      "createdAt": "2026-06-12T11:51:25.064Z",
+      "id": "0Ix2c6aduDI"
+    },
+    {
+      "name": "Gulcha",
+      "course": "Math",
+      "score": 0,
+      "active": true,
+      "createdAt": "2026-06-12T12:19:29.015Z",
+      "id": "AzYHb2xyAr4"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
